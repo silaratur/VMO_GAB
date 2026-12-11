@@ -1,24 +1,30 @@
 {
-  "squad": "vmo-autonomo",
-  "status": "running",
-  "step": { "current": 1, "total": 26, "label": "Coletar Demanda" },
-  "agents": [
-    { "id": "oscar-orquestrador", "name": "Oscar Orquestrador", "icon": "🎯", "status": "idle", "desk": { "col": 1, "row": 1 } },
-    { "id": "iara-inbound", "name": "Iara Inbound", "icon": "📥", "status": "working", "desk": { "col": 2, "row": 1 } },
-    { "id": "felipe-filtro", "name": "Felipe Filtro", "icon": "🔍", "status": "idle", "desk": { "col": 3, "row": 1 } },
-    { "id": "diana-documento", "name": "Diana Documento", "icon": "📋", "status": "idle", "desk": { "col": 1, "row": 2 } },
-    { "id": "rafael-requisito", "name": "Rafael Requisito", "icon": "⚙️", "status": "idle", "desk": { "col": 2, "row": 2 } },
-    { "id": "carlos-cronograma", "name": "Carlos Cronograma", "icon": "📅", "status": "idle", "desk": { "col": 3, "row": 2 } },
-    { "id": "pedro-perigo", "name": "Pedro Perigo", "icon": "⚠️", "status": "idle", "desk": { "col": 1, "row": 3 } },
-    { "id": "marcela-metrica", "name": "Marcela Métrica", "icon": "📊", "status": "idle", "desk": { "col": 2, "row": 3 } },
-    { "id": "fabio-fornecedor", "name": "Fábio Fornecedor", "icon": "📤", "status": "idle", "desk": { "col": 3, "row": 3 } },
-    { "id": "sara-status", "name": "Sara Status", "icon": "📝", "status": "idle", "desk": { "col": 1, "row": 4 } },
-    { "id": "vera-veredito", "name": "Vera Veredito", "icon": "✅", "status": "idle", "desk": { "col": 2, "row": 4 } },
-    { "id": "gabriel-governanca", "name": "Gabriel Governança", "icon": "🛡️", "status": "idle", "desk": { "col": 3, "row": 4 } }
+  "resume_instructions": "Quando o usuario retornar com respostas a P-1/P-2/P-3/P-4/P-5 (sponsor, orcamento, prazo, configuracao vs. customizacao do LG, quesitos legais), retomar em Step 6 (Qualificar Demanda) para Felipe Filtro reavaliar os 10 criterios.",
+  "pending_conditions": [
+    "CB-1: Sponsor formal com evidencia documental (Regra GP 2026-05-24)",
+    "CB-2: Aprovacao de Diretoria da area solicitante + Gerente de TI (Regra GP 2026-05-24)",
+    "CB-3: Orcamento sinalizado ou aprovado",
+    "CB-4: Esclarecimento tecnico (configuracao vs. customizacao do fluxo LG)"
   ],
-  "handoff": null,
+  "current_checkpoint": 9,
+  "status": "em_espera_checkpoint",
   "project": "PROJ-2026-009",
   "demand": "DEM-2026-009",
-  "startedAt": "2026-11-19T00:00:00Z",
-  "updatedAt": "2026-11-19T00:00:00Z"
+  "classification_provisional": "INDETERMINADA (Melhoria Evolutiva Complexa a confirmar como Projeto)",
+  "score": "35/100",
+  "checkpoint_reason": "Usuario confirmou suspensao recomendada por Gabriel Governanca, aguardando resubmissao com P-1 a P-5 respondidas",
+  "steps_completed": [1, 2, 3, 4, 5, 6, 7, 8],
+  "current_step": 9,
+  "started_at": "2026-11-19T00:00:00Z",
+  "artifacts": {
+    "01-qualificacao": [
+      "demanda-coletada.md",
+      "demanda-validada.md",
+      "gate-intake.md",
+      "sizing.md",
+      "qualificacao.md",
+      "gate-qualificacao.md",
+      "qualificacao-aprovada.md"
+    ]
+  }
 }
